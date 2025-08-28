@@ -1,0 +1,27 @@
+docker build -t give_name_of_app path_of_dockerfile (Here myapp is the nap of app it is a tag and . is the path of docker file)  -> It build the docker image from dockerfile
+docker run -p PORT_OF_OUTER_WORLD:PORT_IN_SIDE_DOCKER myapp -> Map the port of docker to outer_world
+Give feedback
+View and manage your local and Docker Hub images.Learn more⁠
+
+1.27 GB / 0 Bytes in use
+
+2 images
+
+Last refresh: 2 hours ago
+
+​
+Search
+
+docker run -it myapp  -> It will run the container from an image
+
+Pushing_Docker_Image_TO_Docker_Hub
+
+1 step : docker build -t Docker_hub_user_name/application_name path_of_docker_file
+docker build -t abhishekbyldd/mynodeapp .  -> It will create an image
+
+2 step : Open terminal 
+docker push Docker_hub_user_name/application_name
+
+
+
+
